@@ -1,0 +1,33 @@
+{
+  "name": "engeller-kalksin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Engelliler Haftası web sitesi ve yönetim paneli: ders ödevi.",
+  "engines": {
+    "node": "^22.22.3 || ^24.15.0 || >=26.0.0"
+  },
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "start": "node --env-file=.env .output/server/index.mjs",
+    "typecheck": "nuxt typecheck",
+    "test": "playwright test",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@fontsource-variable/atkinson-hyperlegible-next": "5.3.0",
+    "@fontsource-variable/bricolage-grotesque": "5.3.0",
+    "@fontsource/opendyslexic": "5.3.0",
+    "nuxt": "4.6.4",
+    "vue": "3.5.45",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.0",
+    "@playwright/test": "1.65.0",
+    "@types/node": "26.6.6",
+    "typescript": "5.9.3",
+    "vue-tsc": "3.3.14"
+  }
+}
